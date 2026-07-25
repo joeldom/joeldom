@@ -1,4 +1,4 @@
-[FC - '99]([https://joeldom.github.io/redesign/sandbox/viewer/v6/](https://archive.org/details/fight.club.10th.anniversary.edition.1999.1080p.brrip.x264.yify_201908))
+[FC - '99](https://archive.org/details/fight.club.10th.anniversary.edition.1999.1080p.brrip.x264.yify_201908)
 
 <!--v2.6.28.5-->
 <!--v2.7.15.1_____________________________________________________________________________________________________________________________________________________________________________________________________.2-->
