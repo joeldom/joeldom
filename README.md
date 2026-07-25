@@ -217,6 +217,10 @@ Here are some ideas to get you started:
 - 💬 Ask me about ... color systems, type, .scss, content and data organization
 - 📫 How to reach me: ... <a href="https://www.linkedin.com/in/joel-dombek-6b056828/" target="_blank">Linkedin</a> or <a href="https://twitter.com/joeldombek" target="_blank">@joeldombek</a>
 
+
+### Want to read some Case Studies?
+[Visit here](https://joeldom.github.io/style-guide/ux/) and take a look...once you confirm a few quick things that is 😉
+
 <!--
 # Hero Video Storyboard 0001
  - abstract, frenetric edits
