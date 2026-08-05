@@ -1,5 +1,5 @@
 <!--v2.6.28.5-->
-<!--v2.8.4.1_____________________________________________________________________________________________________________________________________________________________________________________________________.10-->
+<!--v2.8.4.1_____________________________________________________________________________________________________________________________________________________________________________________________________.11-->
 <!--
         _ _______        _______ _
        /_/_______/\-----/\_______\_\
@@ -254,5 +254,9 @@ Here are some ideas to get you started:
 - [Reclip](https://x.com/cocktailpeanut/status/2044881598118875628?s=200) [Download](https://github.com/krynsky/reclip-pinokio)
 - [Scrapling - Scraper](https://github.com/D4Vinci/Scrapling)
 - [Neko - Browser](https://github.com/m1k1o/neko)
+
+## References
+
+- [Product Design Portfolio](https://www.carmenansio.com/)
   
 [![Joel's Github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=joeldom&theme=dracula)](https://github.com/joeldom/github-readme-activity-graph)
